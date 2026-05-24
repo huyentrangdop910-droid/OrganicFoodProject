@@ -1,0 +1,346 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap');
+
+/* ============================================================== */
+/* PHẦN 1: KHÔI PHỤC CSS GLOBAL ĐỂ CỨU CÁC TRANG KHÁC BỊ VỠ       */
+/* ============================================================== */
+
+/* Trả lại màu nền và chống tràn ngang cho toàn hệ thống */
+/* ========================================================= */
+/* THUỐC ĐẶC TRỊ LỖI BỊ CẮT TRANG - MỞ KHÓA CHIỀU CAO TOÀN CỤC */
+/* ========================================================= */
+html,
+body {
+  margin: 0;
+  padding: 0;
+  width: 100vw;
+  max-width: 100%;
+
+  /* Ép buộc chiều cao tự giãn nở theo nội dung */
+  min-height: 100vh;
+  height: auto !important;
+
+  /* Cấm cuộn ngang, nhưng BẮT BUỘC cho phép cuộn dọc */
+  overflow-x: hidden !important;
+  overflow-y: auto !important;
+}
+
+/* Fix lỗi default mặc định của Vite/React bóp méo giao diện */
+#root {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+*/ * {
+  box-sizing: border-box;
+}
+
+/* 🔥 LỆNH CỨU TRANG COLLECTION: Ép tất cả ảnh thu gọn vào khung, không bị phình khổng lồ 🔥 */
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+
+/* ============================================================== */
+/* PHẦN 2: CSS ĐỘC QUYỀN CHO HOMEPAGE MỚI (Khóa chặt bằng tiền tố hp-) */
+/* ============================================================== */
+
+.hp-main-container {
+  font-family: 'Nunito', sans-serif;
+  width: 100vw;
+  height: 100vh;
+  position: relative;
+  overflow: hidden;
+  background: #ffffff;
+}
+
+.hp-vertical-slider {
+  height: 100vh;
+  width: 100vw;
+  overflow-y: scroll;
+  scroll-snap-type: y mandatory;
+  scroll-behavior: smooth;
+}
+
+.hp-vertical-slider::-webkit-scrollbar {
+  display: none;
+}
+
+.hp-slide {
+  height: 100vh;
+  width: 100vw;
+  scroll-snap-align: start;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-top: 60px;
+}
+
+/* --- MÀU NỀN TỪNG SLIDE --- */
+.hp-bg-white {
+  background-color: #ffffff;
+}
+
+.hp-bg-light {
+  background-color: #fcfcfc;
+}
+
+.hp-bg-green {
+  background-color: #f0fdf4;
+}
+
+/* --- BỐ CỤC SLIDE --- */
+.hp-content-split {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 85%;
+  max-width: 1200px;
+  gap: 60px;
+}
+
+.hp-content-full {
+  width: 85%;
+  max-width: 1300px;
+}
+
+.hp-col-text {
+  flex: 1;
+  text-align: left;
+}
+
+.hp-col-img {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.hp-col-img img {
+  width: 100%;
+  max-height: 70vh;
+  border-radius: 12px;
+  object-fit: cover;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+/* --- CHỮ & CĂN LỀ --- */
+.hp-text-center {
+  text-align: center;
+}
+
+.hp-heading-large {
+  font-size: 54px;
+  font-weight: 900;
+  line-height: 1.1;
+  color: #1f2937;
+  margin-bottom: 25px;
+  letter-spacing: -1px;
+}
+
+.hp-heading-medium {
+  font-size: 42px;
+  font-weight: 800;
+  color: #1f2937;
+  margin-bottom: 25px;
+}
+
+.hp-desc {
+  font-size: 18px;
+  color: #4b5563;
+  margin-bottom: 40px;
+  line-height: 1.6;
+  font-weight: 500;
+}
+
+.hp-section-title {
+  font-size: 42px;
+  font-weight: 800;
+  margin-bottom: 10px;
+  color: #1f2937;
+}
+
+.hp-section-subtitle {
+  font-size: 18px;
+  color: #6b7280;
+  margin-bottom: 50px;
+}
+
+.hp-text-darkgreen {
+  color: #064e3b;
+}
+
+.hp-text-green {
+  color: #065f46;
+}
+
+/* --- NÚT BẤM (BUTTONS) --- */
+.hp-btn-primary {
+  background-color: #00674b;
+  color: #fff;
+  border: none;
+  padding: 16px 40px;
+  font-size: 18px;
+  font-weight: 700;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: 0.3s;
+  z-index: 50;
+  position: relative;
+  display: inline-block;
+}
+
+.hp-btn-primary:hover {
+  background-color: #004d3c;
+  transform: translateY(-2px);
+}
+
+.hp-btn-outline {
+  background-color: transparent;
+  color: #00674b;
+  border: 2px solid #00674b;
+  padding: 14px 38px;
+  font-size: 18px;
+  font-weight: 700;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: 0.3s;
+  z-index: 50;
+  position: relative;
+  display: inline-block;
+}
+
+.hp-btn-outline:hover {
+  background-color: #f0fdf4;
+}
+
+/* --- GRID SẢN PHẨM SLIDE 2 --- */
+.hp-product-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 20px;
+}
+
+.hp-product-card {
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  transition: 0.3s;
+  position: relative;
+  border: 1px solid #e5e7eb;
+  text-align: center;
+}
+
+.hp-product-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+}
+
+.hp-product-card img {
+  width: 100%;
+  height: 160px;
+  object-fit: contain;
+  margin-bottom: 15px;
+}
+
+.hp-product-card h3 {
+  font-size: 16px;
+  font-weight: 700;
+  color: #374151;
+  margin: 0;
+}
+
+.hp-badge {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  background: #ef4444;
+  color: #fff;
+  font-size: 11px;
+  font-weight: 800;
+  padding: 4px 10px;
+  border-radius: 4px;
+  text-transform: uppercase;
+}
+
+.hp-badge-hot {
+  background: #ea580c;
+}
+
+.hp-badge-season {
+  background: #059669;
+}
+
+.hp-badge-sale {
+  background: #2563eb;
+}
+
+/* --- SLIDER INDICATOR --- */
+.hp-indicator-wrapper {
+  position: absolute;
+  right: 30px;
+  top: 50%;
+  transform: translateY(-50%);
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  z-index: 100;
+}
+
+.hp-dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background-color: rgba(0, 103, 75, 0.2);
+  transition: all 0.3s ease;
+}
+
+.hp-dot-active {
+  background-color: #00674b;
+  transform: scale(1.3);
+}
+
+/* --- MOCKUP SLIDE 4 --- */
+.hp-app-mockup {
+  margin-top: 40px;
+  text-align: center;
+}
+
+.hp-app-mockup img {
+  width: 100%;
+  max-width: 600px;
+  max-height: 45vh;
+  border-radius: 20px;
+  object-fit: cover;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.1);
+}
+
+/* --- RESPONSIVE --- */
+@media (max-width: 992px) {
+  .hp-content-split {
+    flex-direction: column;
+    text-align: center;
+    gap: 30px;
+  }
+
+  .hp-product-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .hp-heading-large {
+    font-size: 40px;
+  }
+
+  .hp-section-title,
+  .hp-heading-medium {
+    font-size: 32px;
+  }
+
+  .hp-col-text {
+    text-align: center;
+    padding-left: 0 !important;
+  }
+}

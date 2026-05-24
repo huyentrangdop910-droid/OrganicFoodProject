@@ -1,0 +1,377 @@
+.cart-page-main {
+  padding-top: 6rem;
+  /* Đẩy xuống dưới Header */
+  max-width: 1280px;
+  margin: 0 auto 3rem auto;
+  padding-left: 1.5rem;
+  padding-right: 1.5rem;
+  min-height: 60vh;
+}
+
+.cart-title {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 2rem;
+}
+
+/* Bảng */
+.cart-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+/* Header của bảng */
+.cart-table-header {
+  background-color: #f8f9fa;
+  border-top: 2px solid #111;
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.cart-table-header th {
+  padding: 1rem;
+  text-align: left;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #555;
+  text-transform: uppercase;
+}
+
+.cart-table-header th:nth-child(1) {
+  width: 40%;
+}
+
+/* Sản phẩm */
+.cart-table-header th:nth-child(2) {
+  width: 15%;
+}
+
+/* Đơn giá */
+.cart-table-header th:nth-child(3) {
+  width: 15%;
+}
+
+/* Số lượng */
+.cart-table-header th:nth-child(4) {
+  width: 15%;
+}
+
+/* Số tiền */
+.cart-table-header th:nth-child(5) {
+  width: 15%;
+}
+
+/* Thao tác */
+
+/* Hàng sản phẩm */
+.cart-item-row td {
+  padding: 1.5rem 1rem;
+  border-bottom: 1px solid #e5e5e5;
+  vertical-align: top;
+}
+
+.cart-item-info {
+  display: flex;
+  gap: 1rem;
+}
+
+.cart-item-image {
+  width: 80px;
+  height: 100px;
+  object-fit: cover;
+  background-color: #f4f4f5;
+}
+
+.cart-item-details {
+  display: flex;
+  flex-direction: column;
+}
+
+.cart-item-name {
+  font-weight: 600;
+  color: #111;
+  text-decoration: none;
+}
+
+.cart-item-name:hover {
+  text-decoration: underline;
+}
+
+.cart-item-variant {
+  font-size: 0.85rem;
+  color: #777;
+  margin-top: 0.25rem;
+}
+
+.cart-item-price,
+.cart-item-total {
+  font-weight: 600;
+}
+
+.cart-item-delete {
+  color: #d90429;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+
+.cart-item-delete:hover {
+  text-decoration: underline;
+}
+
+/* Số lượng */
+.cart-quantity-selector {
+  display: flex;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  width: 100px;
+}
+
+.cart-quantity-selector button {
+  width: 30px;
+  height: 30px;
+  background: #f8f9fa;
+  border: none;
+  cursor: pointer;
+}
+
+.cart-quantity-selector span {
+  width: 40px;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 500;
+}
+
+/* frontend/src/pages/customer/TrangGioHang.css */
+/* ... (code cũ của bạn) ... */
+
+/* THÊM MỚI: CSS cho Ô Tích */
+.cart-item-checkbox {
+  width: 16px;
+  height: 16px;
+  cursor: pointer;
+}
+
+
+.cart-table-header th:nth-child(1) {
+  width: 5%;
+}
+
+/* Ô tích */
+.cart-table-header th:nth-child(2) {
+  width: 35%;
+}
+
+/* Sản phẩm */
+.cart-table-header th:nth-child(3) {
+  width: 15%;
+}
+
+/* Đơn giá */
+.cart-table-header th:nth-child(4) {
+  width: 15%;
+}
+
+/* Số lượng */
+.cart-table-header th:nth-child(5) {
+  width: 15%;
+}
+
+/* Thành Tiền */
+.cart-table-header th:nth-child(6) {
+  width: 15%;
+}
+
+/* Thao tác */
+
+
+.cart-checkout-button {
+  display: inline-block;
+  /* Cho phép Link hoạt động như button */
+  text-decoration: none;
+  /* Bỏ gạch chân */
+  background-color: #111;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  padding: 1rem 2.5rem;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  text-align: center;
+}
+
+.cart-checkout-button:hover {
+  background-color: #333;
+}
+
+.cart-item-variant-button {
+  background: #f8f9fa;
+  border: 1px solid #e5e5e5;
+  border-radius: 4px;
+  padding: 0.25rem 0.5rem;
+  font-size: 0.8rem;
+  color: #555;
+  margin-top: 0.5rem;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+}
+
+.cart-item-variant-button:hover {
+  background: #e9ecef;
+}
+
+/* ==========================================================================
+   CSS OVERRIDES STYLE ALNATURA - CHIA ĐÚNG 4 ẢNH / DÒNG CO GIÃN TỰ ĐỘNG
+   ========================================================================== */
+
+/* 1. Lưới hiển thị sản phẩm ép chặt 4 cột */
+.alnatura-product-grid-4-col {
+  display: grid !important;
+  grid-template-columns: repeat(4, 1fr) !important;
+  /* Đúng 4 phần tử một hàng */
+  gap: 25px !important;
+  padding: 20px 0 !important;
+}
+
+/* 2. Lưới hiển thị danh mục 4 cột giống ảnh mẫu Alnatura */
+.alnatura-category-grid-4-col {
+  display: grid !important;
+  grid-template-columns: repeat(4, 1fr) !important;
+  /* Đúng 4 danh mục một hàng */
+  gap: 25px !important;
+  padding: 20px 0 !important;
+}
+
+/* 3. Style thẻ danh mục vuông vức nền trắng cực sạch sẽ */
+.alnatura-category-item-card {
+  background-color: #ffffff !important;
+  border: 1px solid #f0ede9 !important;
+  border-radius: 4px !important;
+  padding: 30px 20px !important;
+  text-align: center !important;
+  text-decoration: none !important;
+  color: #333333 !important;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04) !important;
+  transition: transform 0.2s ease, box-shadow 0.2s ease !important;
+}
+
+.alnatura-category-item-card:hover {
+  transform: translateY(-4px) !important;
+  box-shadow: 0 6px 16px rgba(101, 141, 27, 0.12) !important;
+  /* Đổ bóng hơi hướm xanh lá organic */
+}
+
+.cat-icon-frame {
+  font-size: 32px !important;
+  margin-bottom: 15px !important;
+}
+
+.alnatura-category-item-card h3 {
+  font-size: 16px !important;
+  font-weight: 600 !important;
+  margin: 0 !important;
+  text-transform: capitalize !important;
+}
+
+/* Nút Gợi ý khi được active sẽ có màu đặc biệt tươi tắn */
+.active-recommend {
+  color: #2e7d32 !important;
+  font-weight: bold !important;
+  border-bottom: 3px solid #2e7d32 !important;
+}
+
+/* ==========================================================================
+   CSS PHẪU THUẬT GIAO DIỆN GỢI Ý - THEO PHONG CÁCH DANH MỤC ALNATURA
+   ========================================================================== */
+
+/* 1. Lưới hiển thị 8 sản phẩm gợi ý độc lập (Giữ nguyên cấu trúc 4 cột) */
+.alnatura-product-grid-4-col {
+  display: grid !important;
+  grid-template-columns: repeat(4, 1fr) !important;
+  /* Đúng 4 ảnh trên 1 dòng */
+  gap: 25px !important;
+  padding: 20px 0 !important;
+}
+
+/* 2. 🔥 🔥 🔥 THU NHỎ Ô SẢN PHẨM & ÉP FORM VUÔNG (Giống Danh mục) 🔥 🔥 🔥 */
+/* Chỉ target ProductCard nằm bên trong lưới gợi ý này */
+.alnatura-product-grid-4-col .ProductCard {
+  background-color: #ffffff !important;
+  border: 1px solid #f0ede9 !important;
+  /* Viền mờ chuẩn Alnatura */
+  border-radius: 4px !important;
+  padding: 20px !important;
+  /* standard minimal padding */
+  text-align: center !important;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04) !important;
+  /* Đổ bóng mờ nhẹ */
+  transition: transform 0.2s ease, box-shadow 0.2s ease !important;
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  /* Căn đều nội dung */
+
+  /* 🔥 BÍ KÍP ĐẸP: Ép ô sản phẩm thành hình vuông y hệt danh mục */
+  aspect-ratio: 1 / 1 !important;
+  cursor: pointer !important;
+}
+
+/* Hiệu ứng hover nhẹ khi di chuột vào ô vuông gợi ý */
+.alnatura-product-grid-4-col .ProductCard:hover {
+  transform: translateY(-4px) !important;
+  box-shadow: 0 6px 16px rgba(101, 141, 27, 0.12) !important;
+}
+
+/* 3. 🔥 🔥 🔥 THU NHỎ HÌNH ẢNH SẢN PHẨM TRONG Ô VUÔNG 🔥 🔥 🔥 */
+.alnatura-product-grid-4-col .ProductCard img {
+  /* Ép chiều cao tối đa của ảnh sản phẩm chỉ còn khoảng 50-60% ô vuông */
+  max-height: 55% !important;
+  max-width: 80% !important;
+  /* Thu nhỏ chiều ngang */
+  object-fit: contain !important;
+  /* Căn giữa và giữ nguyên tỷ lệ ảnh */
+  margin: 10px auto !important;
+  /* center */
+  display: block !important;
+}
+
+/* 4. 🔥 🔥 🔥 ẨN BỚT THÔNG TIN GÂY RỐI (CHỈ GIỮ TÊN & GIÁ) 🔥 🔥 🔥 */
+/* Ẩn tag "Mới" */
+.alnatura-product-grid-4-col .ProductCard .badge-new {
+  display: none !important;
+}
+
+/* Ẩn tag "Xuất xứ" và tag "Đơn vị tính" */
+.alnatura-product-grid-4-col .ProductCard .unit-frame,
+.alnatura-product-grid-4-col .ProductCard .origin-frame {
+  display: none !important;
+}
+
+/* Ẩn sao đánh giá (Rating) */
+.alnatura-product-grid-4-col .ProductCard .rating-stars {
+  display: none !important;
+}
+
+/* Thu nhỏ tiêu đề sản phẩm (Tên món ăn) */
+.alnatura-product-grid-4-col .ProductCard h3 {
+  font-size: 14px !important;
+  font-weight: 600 !important;
+  color: #333 !important;
+  margin: 10px 0 !important;
+  display: -webkit-box !important;
+  -webkit-line-clamp: 2 !important;
+  /* Giới hạn tối đa 2 dòng tên */
+  -webkit-box-orient: vertical !important;
+  overflow: hidden !important;
+}
+
+/* Điều chỉnh giá tiền gọn gàng */
+.alnatura-product-grid-4-col .ProductCard .pdp-price {
+  font-size: 16px !important;
+  color: #d90429 !important;
+  font-weight: bold !important;
+  margin: 0 !important;
+}

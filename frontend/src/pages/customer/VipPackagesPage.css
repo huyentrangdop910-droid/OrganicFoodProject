@@ -1,0 +1,230 @@
+.vip-packages-page {
+    background-color: #f8f9fa;
+    min-height: 100vh;
+}
+
+.vip-hero-section {
+    text-align: center;
+    padding: 60px 20px 40px 20px;
+    background: linear-gradient(135deg, #114232 0%, #0F2C59 100%);
+    color: white;
+}
+
+.vip-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background-color: #faad14;
+    color: #000;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.vip-hero-section h1 {
+    font-size: 36px;
+    margin: 0 0 10px 0;
+    font-weight: bold;
+}
+
+.vip-hero-section p {
+    font-size: 16px;
+    max-width: 600px;
+    margin: 0 auto;
+    opacity: 0.8;
+}
+
+.vip-container {
+    max-width: 1200px;
+    margin: -30px auto 60px auto;
+    padding: 0 20px;
+}
+
+.vip-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    justify-content: center;
+}
+
+.vip-card {
+    background: white;
+    border-radius: 16px;
+    border: 1px solid #e8e8e8;
+    padding: 30px 24px;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.03);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.vip-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.08);
+}
+
+.vip-card.popular {
+    border: 2px solid #faad14;
+    box-shadow: 0 8px 24px rgba(250, 173, 20, 0.15);
+}
+
+.popular-tag {
+    position: absolute;
+    top: -14px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #faad14;
+    color: #000;
+    padding: 4px 16px;
+    border-radius: 20px;
+    font-weight: bold;
+    font-size: 12px;
+}
+
+.vip-card-header {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.vip-icon-wrapper {
+    color: #faad14;
+    margin-bottom: 10px;
+}
+
+.pkg-name {
+    font-size: 20px;
+    margin: 0 0 4px 0;
+    color: #333;
+}
+
+.pkg-duration {
+    font-size: 14px;
+    color: #8c8c8c;
+    margin: 0;
+}
+
+.vip-card-price {
+    text-align: center;
+    background-color: #fafafa;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+.price-old {
+    text-decoration: line-through;
+    color: #bfbfbf;
+    font-size: 14px;
+}
+
+.price-current {
+    color: #cf1322;
+    font-weight: bold;
+    margin: 5px 0;
+}
+
+.price-num {
+    font-size: 28px;
+}
+
+.price-discount {
+    background-color: #fff1f0;
+    color: #f5222d;
+    padding: 2px 8px;
+    border-radius: 4px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.vip-card-body {
+    flex-grow: 1;
+}
+
+.pkg-desc {
+    font-size: 14px;
+    color: #595959;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.divider-dashed {
+    border-top: 1px dashed #e8e8e8;
+    margin: 15px 0;
+}
+
+.privilege-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.privilege-list li {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    font-size: 13px;
+    color: #434343;
+    margin-bottom: 12px;
+    line-height: 1.4;
+}
+
+.check-icon {
+    color: #52c41a;
+    flex-shrink: 0;
+    margin-top: 2px;
+}
+
+.vip-card-footer {
+    margin-top: 25px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.btn-buy-vip {
+    width: 100%;
+    background: #114232;
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    transition: background 0.2s;
+}
+
+.btn-buy-vip:hover {
+    background: #1a5f49;
+}
+
+.btn-detail-vip {
+    width: 100%;
+    background: transparent;
+    color: #595959;
+    border: 1px solid #d9d9d9;
+    padding: 10px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 500;
+    transition: all 0.2s;
+}
+
+.btn-detail-vip:hover {
+    color: #114232;
+    border-color: #114232;
+    background-color: #f6ffed;
+}
+
+.vip-loading {
+    text-align: center;
+    padding: 100px;
+    font-size: 18px;
+    color: #666;
+}

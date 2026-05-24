@@ -1,0 +1,226 @@
+/* Import font chữ Quicksand hoặc Nunito mềm mại từ Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap');
+
+body,
+html {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  /* Sử dụng font chữ mới với các nét bo cong, tạo cảm giác thân thiện */
+  font-family: 'Nunito', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #333;
+}
+
+/* Layout chia tỷ lệ 60/40 thay vì 50/50 */
+.auth-page-split {
+  display: flex;
+  min-height: 100vh;
+  width: 100%;
+}
+
+/* Nửa bên trái: Chiếm 60% diện tích */
+.auth-left-panel {
+  flex: 6;
+  background-color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 50px 20px;
+}
+
+.auth-logo-container {
+  width: 100%;
+  max-width: 420px;
+  margin-bottom: 40px;
+  text-align: center;
+}
+
+.auth-logo-text {
+  font-size: 26px;
+  font-weight: 800;
+  color: #2c3e50;
+  text-decoration: none;
+  letter-spacing: 1.5px;
+  /* Giãn chữ một chút cho thanh thoát */
+}
+
+.auth-form-wrapper {
+  width: 100%;
+  max-width: 420px;
+  /* Nới rộng form ra một chút cho thoáng */
+}
+
+.auth-heading {
+  font-size: 26px;
+  font-weight: 700;
+  color: #2c3e50;
+  margin-bottom: 35px;
+  text-align: center;
+}
+
+.input-group {
+  margin-bottom: 22px;
+}
+
+.input-group label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: #555;
+  /* Chữ label nhạt hơn một chút */
+  font-size: 14px;
+}
+
+/* Làm mềm các ô nhập liệu */
+.input-group input {
+  width: 100%;
+  padding: 14px 16px;
+  border: 1px solid #d1d5db;
+  border-radius: 10px;
+  /* Bo góc tròn hơn */
+  font-size: 15px;
+  background-color: #f9fafb;
+  /* Nền input hơi xám nhẹ */
+  box-sizing: border-box;
+  transition: all 0.3s ease;
+  font-family: inherit;
+  /* Kế thừa font chữ mềm của thẻ body */
+}
+
+.input-group input:focus {
+  outline: none;
+  border-color: #4caf50;
+  /* Viền xanh lá khi click vào */
+  background-color: #ffffff;
+  box-shadow: 0 0 0 3px rgba(76, 175, 80, 0.1);
+  /* Đổ bóng nhẹ thay vì viền gắt */
+}
+
+.auth-actions {
+  margin-top: 35px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Nút bấm chính (Trang form trắng) */
+.btn-primary {
+  width: 100%;
+  padding: 15px;
+  background-color: #388e3c;
+  /* Đổi sang màu Xanh lá cây chuẩn Organic */
+  color: white;
+  border: none;
+  border-radius: 30px;
+  /* Bo góc thành hình viên thuốc (pill) cực kỳ mềm mại */
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 0.3s, transform 0.1s;
+  font-family: inherit;
+}
+
+.btn-primary:hover {
+  background-color: #2e7d32;
+  transform: translateY(-1px);
+  /* Nổi lên một chút khi hover */
+}
+
+.forgot-password {
+  margin-top: 18px;
+  font-size: 14px;
+  color: #6b7280;
+  text-decoration: none;
+  cursor: pointer;
+  transition: color 0.2s;
+}
+
+.forgot-password:hover {
+  color: #388e3c;
+  text-decoration: underline;
+}
+
+/* ========================================================= */
+/* Nửa bên phải: Chiếm 40% diện tích, Vàng sậm hơn (Mustard) */
+/* ========================================================= */
+.auth-right-panel {
+  flex: 4;
+  background-color: #eab308;
+  /* Vàng sậm (Tailwind yellow-500) ấm và sang hơn */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px;
+}
+
+.auth-promo-content {
+  max-width: 380px;
+  text-align: center;
+}
+
+.promo-heading {
+  font-size: 30px;
+  font-weight: 800;
+  color: #1f2937;
+  /* Đen nhạt mềm mại */
+  margin-bottom: 25px;
+}
+
+.promo-text {
+  font-size: 16px;
+  color: #374151;
+  line-height: 1.7;
+  margin-bottom: 20px;
+  font-weight: 600;
+}
+
+/* Nút bấm phụ (Nằm trên nền vàng) */
+.btn-secondary {
+  margin-top: 25px;
+  padding: 14px 45px;
+  background-color: #ffffff;
+  color: #1f2937;
+
+  /* Triệt tiêu hoàn toàn viền xanh mặc định của trình duyệt */
+  border: none !important;
+  outline: none !important;
+  -webkit-appearance: none;
+
+  border-radius: 30px;
+  /* Hình viên thuốc đồng bộ */
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+  /* Đổ bóng nhẹ để tách nút khỏi nền vàng */
+  transition: all 0.3s ease;
+  font-family: inherit;
+}
+
+.btn-secondary:hover {
+  background-color: #f3f4f6;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+  transform: translateY(-2px);
+}
+
+.btn-secondary:active {
+  transform: translateY(0);
+}
+
+/* Tương thích màn hình điện thoại */
+@media (max-width: 900px) {
+  .auth-page-split {
+    flex-direction: column;
+  }
+
+  .auth-left-panel,
+  .auth-right-panel {
+    flex: none;
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  .auth-right-panel {
+    padding: 60px 20px;
+  }
+}

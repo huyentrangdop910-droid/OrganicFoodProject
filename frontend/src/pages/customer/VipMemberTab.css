@@ -1,0 +1,186 @@
+/* frontend/src/components/VipMemberTab.css */
+
+.vip-member-tab {
+    font-family: 'Inter', sans-serif;
+    color: #333;
+}
+
+.vip-loading-state {
+    padding: 40px 20px;
+    text-align: center;
+    color: #8c8c8c;
+    font-size: 16px;
+}
+
+/* Trạng thái chưa có gói VIP */
+.vip-tab-empty {
+    text-align: center;
+    padding: 50px 20px;
+    background: #fff;
+    border-radius: 8px;
+    border: 1px dashed #d9d9d9;
+}
+
+.vip-tab-empty h3 {
+    color: #595959;
+    margin-bottom: 15px;
+    font-size: 20px;
+}
+
+.vip-tab-empty p {
+    color: #8c8c8c;
+    margin-bottom: 25px;
+}
+
+.vip-tab-empty button {
+    background: #faad14;
+    color: #000;
+    padding: 12px 28px;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 15px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.vip-tab-empty button:hover {
+    background: #e69b0e;
+    transform: translateY(-2px);
+}
+
+/* Header khi đã có gói VIP */
+.vip-status-header {
+    background: #f6ffed;
+    border: 1px solid #b7eb8f;
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 24px;
+}
+
+.vip-status-header h2 {
+    color: #237804;
+    margin: 0 0 10px 0;
+    font-size: 22px;
+}
+
+.vip-status-header p {
+    margin: 0;
+    font-size: 15px;
+}
+
+.status-active {
+    color: #52c41a;
+    font-weight: bold;
+}
+
+/* Form chọn ngày và thực đơn */
+.vip-menu-form {
+    background: #fff;
+    padding: 25px;
+    border-radius: 8px;
+    border: 1px solid #e8e8e8;
+}
+
+.form-title {
+    margin-top: 0;
+    margin-bottom: 20px;
+    font-size: 18px;
+    color: #114232;
+}
+
+.form-group {
+    margin-bottom: 24px;
+}
+
+.form-group label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 12px;
+    color: #262626;
+}
+
+/* Grid chọn ngày */
+.days-grid {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.day-btn {
+    padding: 10px 18px;
+    border-radius: 20px;
+    border: 1px solid #d9d9d9;
+    background: #fff;
+    color: #595959;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    font-size: 14px;
+}
+
+.day-btn:hover {
+    border-color: #52c41a;
+    color: #52c41a;
+}
+
+.day-btn.selected {
+    border: 2px solid #52c41a;
+    background: #f6ffed;
+    color: #237804;
+    font-weight: bold;
+}
+
+/* Textarea ghi chú */
+.form-group textarea {
+    width: 100%;
+    padding: 15px;
+    border-radius: 8px;
+    border: 1px solid #d9d9d9;
+    font-family: inherit;
+    font-size: 14px;
+    resize: vertical;
+    transition: border-color 0.3s;
+}
+
+.form-group textarea:focus {
+    outline: none;
+    border-color: #52c41a;
+}
+
+/* Nút Submit */
+.btn-submit-request {
+    background: #114232;
+    color: #fff;
+    padding: 14px 28px;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 15px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.btn-submit-request:hover {
+    background: #0a291f;
+}
+
+/* Trạng thái sau khi gửi form (Đợi Staff) */
+.vip-ticket-status {
+    text-align: center;
+    padding: 50px 20px;
+    background: #fff;
+    border-radius: 8px;
+    border: 1px solid #e8e8e8;
+}
+
+.ticket-title {
+    color: #faad14;
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+.vip-ticket-status p {
+    color: #595959;
+    line-height: 1.6;
+    margin-bottom: 10px;
+}

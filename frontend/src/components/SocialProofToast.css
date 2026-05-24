@@ -1,0 +1,90 @@
+.social-proof-toast {
+    position: fixed;
+    bottom: 30px;
+    left: 30px;
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+    padding: 15px;
+    width: 320px;
+    z-index: 9999;
+    border: 1px solid #eaeaea;
+}
+
+.toast-content {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.toast-image {
+    width: 60px;
+    height: 60px;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+.toast-info {
+    flex: 1;
+}
+
+.toast-product-name {
+    margin: 0 0 5px 0;
+    font-size: 14px;
+    font-weight: 700;
+    color: #333;
+}
+
+.toast-time-text {
+    margin: 0;
+    font-size: 12px;
+    color: #666;
+    line-height: 1.4;
+}
+
+.close-toast-btn {
+    position: absolute;
+    top: 5px;
+    right: 5px;
+    background: none;
+    border: none;
+    color: #999;
+    cursor: pointer;
+    padding: 2px;
+}
+
+.close-toast-btn:hover {
+    color: #333;
+}
+
+/* Hiệu ứng trượt vào từ góc trái */
+.slide-in {
+    animation: slideInLeft 0.5s cubic-bezier(0.25, 0.46, 0.45, 0.94) both;
+}
+
+@keyframes slideInLeft {
+    0% {
+        transform: translateX(-100%);
+        opacity: 0;
+    }
+
+    100% {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+/* Thêm đoạn này vào dưới cùng file SocialProofToast.css của bạn */
+.toast-link-wrapper {
+    text-decoration: none;
+    /* Xóa gạch chân của thẻ thẻ Link */
+    color: inherit;
+    display: block;
+    cursor: pointer;
+    transition: opacity 0.2s ease;
+}
+
+.toast-link-wrapper:hover {
+    opacity: 0.85;
+    /* Di chuột vào sẽ mờ nhẹ tạo cảm giác clickable */
+}

@@ -1,0 +1,125 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap');
+
+.employee-login-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    /* Màu nền xanh lá pastel (Xanh bơ) y hệt Misfits Market */
+    background-color: #dcedc8;
+    font-family: 'Nunito', sans-serif;
+}
+
+.employee-login-card {
+    background-color: #ffffff;
+    width: 100%;
+    max-width: 450px;
+    padding: 40px;
+    border-radius: 8px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+    box-sizing: border-box;
+}
+
+.portal-title {
+    text-align: center;
+    font-family: 'Georgia', serif;
+    /* Font có chân tạo cảm giác hoài cổ/tin cậy */
+    font-size: 26px;
+    color: #2c3e50;
+    margin-bottom: 10px;
+    margin-top: 0;
+}
+
+.welcome-text {
+    text-align: center;
+    font-size: 18px;
+    font-weight: 800;
+    color: #333;
+    margin-bottom: 30px;
+}
+
+.error-alert {
+    background-color: #fee2e2;
+    color: #dc2626;
+    padding: 12px;
+    border-radius: 6px;
+    font-size: 14px;
+    margin-bottom: 20px;
+    text-align: center;
+    font-weight: 600;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 14px;
+    font-weight: 800;
+    color: #1f2937;
+    margin-bottom: 8px;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+    font-size: 15px;
+    box-sizing: border-box;
+    outline: none;
+    transition: border-color 0.2s;
+    font-family: 'Nunito', sans-serif;
+}
+
+.form-group input:focus {
+    border-color: #2e7d32;
+    box-shadow: 0 0 0 2px rgba(46, 125, 50, 0.1);
+}
+
+.forgot-pw-link {
+    text-align: left;
+    margin-bottom: 20px;
+}
+
+.forgot-pw-link span {
+    font-size: 14px;
+    font-weight: 700;
+    color: #2e7d32;
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+.btn-signin {
+    width: 100%;
+    padding: 14px;
+    background-color: #2e7d32;
+    /* Xanh lá đậm */
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background-color 0.2s;
+    font-family: inherit;
+}
+
+.btn-signin:hover {
+    background-color: #1b5e20;
+}
+
+.help-text {
+    margin-top: 25px;
+    text-align: center;
+    font-size: 14px;
+    color: #4b5563;
+}
+
+.highlight-link {
+    color: #2e7d32;
+    font-weight: 700;
+    text-decoration: underline;
+    cursor: pointer;
+}

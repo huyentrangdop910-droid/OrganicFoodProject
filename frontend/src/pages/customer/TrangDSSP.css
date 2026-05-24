@@ -1,0 +1,302 @@
+/* =================================== */
+/* 2. MENU NGANG STICKY (ALNATURA)     */
+/* =================================== */
+.horizontal-sticky-menu {
+  position: sticky;
+  top: 60px;
+  /* Cố định ngay dưới Header */
+  background-color: #fff;
+  border-bottom: 2px solid #e5e5e5;
+  z-index: 90;
+  display: flex;
+  justify-content: center;
+  padding: 0 20px;
+}
+
+.menu-container {
+  display: flex;
+  gap: 40px;
+}
+
+.menu-container button {
+  background: none;
+  border: none;
+  padding: 20px 0;
+  font-size: 15px;
+  font-weight: 700;
+  color: #658d1b;
+  /* Màu xanh Alnatura */
+  cursor: pointer;
+  text-transform: uppercase;
+  border-bottom: 3px solid transparent;
+  transition: all 0.3s ease;
+}
+
+.menu-container button:hover {
+  color: #8b133b;
+  /* Màu đỏ đô Alnatura */
+  border-bottom: 3px solid #8b133b;
+}
+
+/* =================================== */
+/* 3. SECTION CÁC KHU VỰC CUỘN         */
+/* =================================== */
+.alnatura-section {
+  padding: 60px 5%;
+}
+
+.alnatura-section.bg-light {
+  background-color: #fbfbf6;
+  /* Nền kem nhẹ nhàng */
+}
+
+.section-title {
+  text-align: center;
+  font-size: 26px;
+  font-weight: 700;
+  margin-bottom: 40px;
+  text-transform: uppercase;
+}
+
+/* Lưới hiển thị danh mục */
+.category-cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.category-card {
+  background: #fff;
+  border: 1px solid #eee;
+  padding: 30px 20px;
+  text-align: center;
+  text-decoration: none;
+  color: #333;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+}
+
+.category-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.05);
+}
+
+.cat-icon {
+  font-size: 40px;
+}
+
+.category-card h3 {
+  font-size: 16px;
+  font-weight: 700;
+}
+
+/* =================================== */
+/* 4. PRODUCT BADGE (Chữ MỚI màu xanh) */
+/* =================================== */
+.product-badge-wrapper {
+  position: relative;
+}
+
+.badge-new {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  background-color: #658d1b;
+  color: white;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  font-weight: bold;
+  z-index: 10;
+  font-style: italic;
+}
+
+/* =================================== */
+/* 5. TRANG DANH MỤC CỤ THỂ VÀ BỘ LỌC  */
+/* =================================== */
+.specific-category-view {
+  padding: 40px 5%;
+  max-width: 1300px;
+  margin: 0 auto;
+}
+
+.category-header-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 2px solid #f0f0f0;
+  padding-bottom: 15px;
+  margin-bottom: 20px;
+}
+
+.category-header-bar h2 {
+  font-size: 28px;
+  color: #2e7d32;
+  font-weight: 700;
+}
+
+.sort-filter-box {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: #fbfbf6;
+  padding: 8px 15px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+}
+
+.sort-select {
+  border: none;
+  background: transparent;
+  font-size: 15px;
+  color: #333;
+  outline: none;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.product-count {
+  color: #888;
+  margin-bottom: 20px;
+  font-size: 14px;
+}
+
+/* Kế thừa lưới Grid cho ProductCard từ file cũ */
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Thêm hiệu ứng cuộn mượt cho toàn bộ trang */
+html {
+  scroll-behavior: smooth;
+}
+
+/* ==========================================================================
+   CSS LAYOUT CHUẨN ĐỒNG BỘ - ẢNH TO RÕ NÉT, 4 SẢN PHẨM / DÒNG
+   ========================================================================== */
+
+/* 1. Lưới Grid phân phối đồng đều hệ thống 4 cột cố định */
+.alnatura-organic-grid-4-col {
+  display: grid !important;
+  grid-template-columns: repeat(4, 1fr) !important;
+  /* Luôn luôn 4 cột đều nhau */
+  gap: 25px !important;
+  padding: 20px 0 !important;
+  width: 100% !important;
+  box-sizing: border-box !important;
+}
+
+/* 2. Style thẻ khối sản phẩm: Rộng rãi, hiển thị ảnh bự hơn */
+.alnatura-organic-card {
+  background-color: #ffffff !important;
+  border: 1px solid #f0ede9 !important;
+  /* Viền mờ thanh lịch */
+  border-radius: 8px !important;
+  /* Bo góc mềm mại hơn */
+  padding: 15px !important;
+  /* Giảm padding để nhường chỗ cho ảnh to ra */
+  text-align: center !important;
+  text-decoration: none !important;
+  color: #333333 !important;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04) !important;
+  /* Đổ bóng mờ mịn */
+  transition: transform 0.2s ease, box-shadow 0.2s ease !important;
+
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  /* Căn dãn đều nội dung */
+  height: 100% !important;
+  box-sizing: border-box !important;
+  cursor: pointer !important;
+}
+
+.alnatura-organic-card:hover {
+  transform: translateY(-4px) !important;
+  box-shadow: 0 6px 16px rgba(101, 141, 27, 0.12) !important;
+}
+
+/* 3. Khung khống chế ảnh: Phóng to gấp đôi để khách nhìn rõ hàng */
+.organic-thumb-frame {
+  height: 200px !important;
+  /* Đã tăng chiều cao lên rất lớn để khoe ảnh */
+  width: 100% !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  margin-bottom: 15px !important;
+  position: relative !important;
+  overflow: hidden !important;
+}
+
+/* Ép ảnh nở to tràn khung nhưng vẫn giữ đúng tỷ lệ không bị méo */
+.organic-main-img {
+  max-height: 100% !important;
+  max-width: 100% !important;
+  object-fit: contain !important;
+}
+
+/* 4. Khối văn bản thông tin nằm ở đáy dưới */
+.organic-card-info {
+  text-align: center !important;
+  width: 100% !important;
+  margin-top: auto !important;
+  /* Tự động đẩy cụm chữ xuống đáy card */
+}
+
+.organic-card-title {
+  font-size: 15px !important;
+  font-weight: 600 !important;
+  color: #333333 !important;
+  margin: 5px 0 8px 0 !important;
+  text-transform: none !important;
+  line-height: 1.4 !important;
+  display: -webkit-box !important;
+  -webkit-line-clamp: 2 !important;
+  /* Giới hạn chữ tối đa 2 dòng không phá form */
+  -webkit-box-orient: vertical !important;
+  overflow: hidden !important;
+}
+
+.organic-card-price {
+  font-size: 16px !important;
+  color: #d90429 !important;
+  font-weight: 700 !important;
+  margin: 0 !important;
+}
+
+/* 5. Nhãn Tag Mới nhỏ gọn ở góc ảnh (nếu có) */
+.organic-badge-new {
+  position: absolute !important;
+  top: 0px !important;
+  left: 0px !important;
+  background-color: #658d1b !important;
+  color: white !important;
+  font-size: 11px !important;
+  font-weight: bold !important;
+  padding: 4px 8px !important;
+  border-radius: 4px !important;
+  text-transform: uppercase !important;
+  z-index: 10 !important;
+}
+
+/* Màu nút menu khi được active */
+.active-recommend {
+  color: #2e7d32 !important;
+  font-weight: bold !important;
+  border-bottom: 3px solid #2e7d32 !important;
+}
